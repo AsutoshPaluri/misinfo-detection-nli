@@ -1,0 +1,72 @@
+# ----- macOS -----
+.DS_Store
+
+# ----- Python -----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ----- Virtualenvs -----
+venv/
+env/
+.venv/
+ENV/
+
+# ----- Editor / IDE -----
+.vscode/
+.idea/
+*.swp
+*~
+
+# ----- Jupyter -----
+.ipynb_checkpoints/
+
+# ----- R -----
+.Rhistory
+.RData
+.Ruserdata
+
+# ----- Project-specific heavy artifacts -----
+# Model weights & checkpoints (re-download/re-train; not for git)
+models/
+checkpoints/
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.h5
+
+# Datasets (large; document the source in README instead)
+data/
+*.csv
+*.tsv
+*.jsonl
+*.parquet
+
+# Cache (SHA1-keyed evidence pool, HF cache, etc.)
+.cache/
+cache/
+*.cache
+
+# Streamlit / runtime logs
+.streamlit/
+logs/
+*.log
+
+# Results / generated outputs (keep README-able summaries, ignore raw dumps)
+results/raw/
+results/**/*.pkl
+results/**/*.npy
+
+# Environment / secrets
+.env
+.env.local
+*.key
+secrets.json

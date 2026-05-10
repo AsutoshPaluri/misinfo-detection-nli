@@ -1,0 +1,42 @@
+{
+  "best": "LinearSVM",
+  "dataset": "fake_news",
+  "results": [
+    {
+      "stage": 1,
+      "model": "LogisticRegression",
+      "dataset": "fake_news",
+      "accuracy": 0.9768,
+      "macro_f1": 0.9767,
+      "f1_real": 0.9782,
+      "seconds": 22.61
+    },
+    {
+      "stage": 1,
+      "model": "MultinomialNB",
+      "dataset": "fake_news",
+      "accuracy": 0.9437,
+      "macro_f1": 0.9435,
+      "f1_real": 0.9471,
+      "seconds": 22.57
+    },
+    {
+      "stage": 1,
+      "model": "LinearSVM",
+      "dataset": "fake_news",
+      "accuracy": 0.9819,
+      "macro_f1": 0.9818,
+      "f1_real": 0.983,
+      "seconds": 23.28
+    },
+    {
+      "stage": 1,
+      "model": "RandomForest",
+      "dataset": "fake_news",
+      "accuracy": 0.977,
+      "macro_f1": 0.9769,
+      "f1_real": 0.9782,
+      "seconds": 30.7
+    }
+  ]
+}

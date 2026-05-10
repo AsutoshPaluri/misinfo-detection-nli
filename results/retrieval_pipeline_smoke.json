@@ -1,0 +1,35 @@
+{
+  "approach": "Retrieval-augmented NLI (live DuckDuckGo web search + DeBERTa-v3-large NLI)",
+  "model": "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli",
+  "retrieval": "DuckDuckGo via `ddgs` PyPI library — no API key, endpoint rotation",
+  "training": "zero-shot at inference (no fine-tuning needed)",
+  "smoke_test": {
+    "n_claims": 13,
+    "correct": 13,
+    "accuracy": 1.0
+  },
+  "class_breakdown": {
+    "Real": "6/6 (soda-bad, sugar, water boiling, exercise, climate, smoking all correct)",
+    "Disinformation": "7/7 (earth flat, vaccines, microchips, 10% brain, 5G, 2020 election, Great Wall all correct)"
+  },
+  "pipeline_features": [
+    "Live DuckDuckGo web search (no Wikipedia dependency)",
+    "Multi-query retrieval: raw claim + fact-check/myth-oriented backup",
+    "Deduplication across query pools by URL → title",
+    "Sentence-level NLI scoring on full snippet bodies (up to ~1300 chars)",
+    "Topical weight (word overlap + numeric match) on info_score",
+    "Title-aware contradiction penalty (suppresses false positives on tangential results)",
+    "Tiered aggregation: strong max (>0.7) -> moderate max with directional mean (>0.55) -> mean fallback",
+    "Returns evidence snippets with URLs + entail/neutral/contra scores for explainability"
+  ],
+  "vs_prior_stages": {
+    "v1_roberta_initial": "70% curated smoke, hallucinated on sugar",
+    "v2_roberta_plus_datasets": "96% curated smoke, still failed on OOD general claims",
+    "v3_frozen_deberta": "70% curated, 50% macro-F1, Misinfo class collapsed (recall 0.17)",
+    "retrieval_v1_wiki_single_query": "75% (9/12) spot-check",
+    "retrieval_v2_wiki_multiquery": "83% (10/12) spot-check",
+    "retrieval_v3_ddg_singlequery": "69% (9/13) — DDG returned off-topic results for mythical claims",
+    "retrieval_v4_ddg_multiquery_base_nli": "92% (12/13) spot-check, evidence-backed predictions",
+    "retrieval_v5_ddg_multiquery_large_nli": "100% (13/13) spot-check — upgraded NLI to DeBERTa-v3-large trained on MNLI+FEVER+ANLI+Ling+WANLI"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "best": "RandomForest_Ling",
+  "dataset": "fake_news",
+  "results": [
+    {
+      "stage": 2,
+      "model": "LogReg_Ling",
+      "dataset": "fake_news",
+      "accuracy": 0.9032,
+      "macro_f1": 0.9025,
+      "f1_real": 0.9105,
+      "seconds": 433.01
+    },
+    {
+      "stage": 2,
+      "model": "LinearSVM_Ling",
+      "dataset": "fake_news",
+      "accuracy": 0.903,
+      "macro_f1": 0.9023,
+      "f1_real": 0.9107,
+      "seconds": 401.91
+    },
+    {
+      "stage": 2,
+      "model": "RandomForest_Ling",
+      "dataset": "fake_news",
+      "accuracy": 0.9224,
+      "macro_f1": 0.9222,
+      "f1_real": 0.9263,
+      "seconds": 385.1
+    },
+    {
+      "stage": 2,
+      "model": "GBDT_Ling",
+      "dataset": "fake_news",
+      "accuracy": 0.9186,
+      "macro_f1": 0.9182,
+      "f1_real": 0.9238,
+      "seconds": 394.49
+    }
+  ]
+}

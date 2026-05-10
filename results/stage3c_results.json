@@ -1,0 +1,5 @@
+{
+  "model": "roberta-base-3class-LIAR",
+  "accuracy": 0.477,
+  "macro_f1": 0.4613
+}

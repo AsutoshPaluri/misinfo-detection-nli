@@ -1,0 +1,25 @@
+{
+  "dataset": "fake_news",
+  "ensemble": {
+    "accuracy": 0.9851,
+    "macro_f1": 0.985,
+    "f1_real": 0.986
+  },
+  "components_argmax": {
+    "tfidf_only": {
+      "accuracy": 0.9756,
+      "macro_f1": 0.9755,
+      "f1_real": 0.977
+    },
+    "ling_only": {
+      "accuracy": 0.921,
+      "macro_f1": 0.9208,
+      "f1_real": 0.9251
+    },
+    "llm_only": {
+      "accuracy": 0.9853,
+      "macro_f1": 0.9853,
+      "f1_real": 0.9863
+    }
+  }
+}

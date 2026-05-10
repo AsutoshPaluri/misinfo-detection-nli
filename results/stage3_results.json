@@ -1,0 +1,8 @@
+{
+  "stage": 3,
+  "model": "roberta-base-finetuned",
+  "dataset": "fake_news",
+  "accuracy": 0.9853,
+  "macro_f1": 0.9853,
+  "f1_real": 0.9863
+}

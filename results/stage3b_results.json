@@ -1,0 +1,10 @@
+{
+  "model": "TF-IDF + LogReg (3-class LIAR)",
+  "classes": [
+    "Disinformation",
+    "Misinformation",
+    "Real"
+  ],
+  "accuracy": 0.4443,
+  "macro_f1": 0.4404
+}

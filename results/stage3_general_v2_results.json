@@ -1,0 +1,15 @@
+{
+  "model": "roberta-base v2 (FEVER+LIAR+VitaminC+CLIMATE-FEVER+seeds)",
+  "training_size": 67961,
+  "class_weights": [
+    1.2883113436457385,
+    1.2829123721070714,
+    0.6923703862179977
+  ],
+  "liar_test_accuracy": 0.4528,
+  "liar_test_macro_f1": 0.4476,
+  "general_val_accuracy": 0.5994,
+  "general_val_macro_f1": 0.5984,
+  "curated_smoke_accuracy": 0.9667,
+  "curated_smoke_macro_f1": 0.9627
+}

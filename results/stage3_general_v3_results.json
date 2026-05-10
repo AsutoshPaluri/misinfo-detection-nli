@@ -1,0 +1,17 @@
+{
+  "model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli v3 (frozen body, CREAK replaces LIAR)",
+  "device": "mps",
+  "batch_size": 32,
+  "frozen_body_params_M": 183.8,
+  "trainable_head_params_k": 592.9,
+  "training_size": 46626,
+  "epochs": 2,
+  "best_val_macro_f1": 0.5027,
+  "general_val_accuracy": 0.5705,
+  "general_val_macro_f1": 0.5027,
+  "liar_test_accuracy": null,
+  "liar_test_macro_f1": null,
+  "curated_smoke_accuracy": 0.7027,
+  "curated_smoke_macro_f1": 0.5746,
+  "spot_check_accuracy": 0.9
+}

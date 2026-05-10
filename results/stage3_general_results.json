@@ -1,0 +1,8 @@
+{
+  "model": "roberta-base fine-tuned on FEVER+LIAR",
+  "training_data": "FEVER (general facts) + LIAR (political claims)",
+  "liar_test_accuracy": 0.4778,
+  "liar_test_macro_f1": 0.4695,
+  "fever_val_accuracy": 0.6436,
+  "fever_val_macro_f1": 0.643
+}
